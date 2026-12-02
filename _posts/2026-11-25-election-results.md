@@ -6,11 +6,13 @@ author: conrad
 categories: [Other]
 ---
 
-I'm a coastal liberal and progressive with views that don't align with the views
-of most voters in the United States. By choice, I live in Somerville,
-Massachusetts, a deep blue city in a deep blue state where my views are
-mainstream. I believe government is a system empowered by the voters for helping
-the residents of our country, not to hold them down.
+I'm a coastal liberal (having been raised on the West Coast, where I lived for
+thirty-five years and now having lived on the East Coast for twenty-five years,
+with twelve years inbetween living in the Midwest) and a progressive with views
+that don't align with the views of most voters in the United States. By choice,
+I live in Somerville, Massachusetts, a deep blue city in a deep blue state where
+my views are mainstream. I believe government is a system empowered by the
+voters for helping the residents of our country, not to hold them down.
 
 I was surprised and gratified by size of the blue wave that rolled through the
 United States on election day. The voters rejected the corrupt
