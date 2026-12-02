@@ -430,10 +430,11 @@ and saturation and differed only in the lightness. (See
 [hsl()](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl) for
 more information.)
 
-The table below displays colors for hues ranging from `0deg` to `330deg`,
-saturation `20%`, and lightness ranging from `0%` (black) to `100%` (white). The
-rightmost, grayscale column has saturation set to `0%`. At the time of writing,
-the colors in this blog were derived from hue `150deg` and saturation `20%`.
+After I experimented with the saturation levels, trying `20%` and `40%`, I
+decided I preferred setting saturation to `40%`. The table below displays colors
+at saturation `40%`, hues ranging from `0deg`
+to `330deg`, and lightness ranging from `0%` (black) to `100%` (white). The
+grayscale column at the far right has saturation set to `0%`.
 
 <table>
   <thead>
@@ -460,182 +461,184 @@ the colors in this blog were derived from hue `150deg` and saturation `20%`.
   <tbody>
     <tr>
       <th style="text-align: end">0</th>
-      <td style="background-color: hsl(0, 20%, 0%)"></td>
-      <td style="background-color: hsl(30, 20%, 0%)"></td>
-      <td style="background-color: hsl(60, 20%, 0%)"></td>
-      <td style="background-color: hsl(90, 20%, 0%)"></td>
-      <td style="background-color: hsl(120, 20%, 0%)"></td>
-      <td style="background-color: hsl(150, 20%, 0%)"></td>
-      <td style="background-color: hsl(180, 20%, 0%)"></td>
-      <td style="background-color: hsl(210, 20%, 0%)"></td>
-      <td style="background-color: hsl(240, 20%, 0%)"></td>
-      <td style="background-color: hsl(270, 20%, 0%)"></td>
-      <td style="background-color: hsl(300, 20%, 0%)"></td>
-      <td style="background-color: hsl(330, 20%, 0%)"></td>
+      <td style="background-color: hsl(0, 40%, 0%)"></td>
+      <td style="background-color: hsl(30, 40%, 0%)"></td>
+      <td style="background-color: hsl(60, 40%, 0%)"></td>
+      <td style="background-color: hsl(90, 40%, 0%)"></td>
+      <td style="background-color: hsl(120, 40%, 0%)"></td>
+      <td style="background-color: hsl(150, 40%, 0%)"></td>
+      <td style="background-color: hsl(180, 40%, 0%)"></td>
+      <td style="background-color: hsl(210, 40%, 0%)"></td>
+      <td style="background-color: hsl(240, 40%, 0%)"></td>
+      <td style="background-color: hsl(270, 40%, 0%)"></td>
+      <td style="background-color: hsl(300, 40%, 0%)"></td>
+      <td style="background-color: hsl(330, 40%, 0%)"></td>
       <td style="background-color: hsl(0, 0%, 0%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">10</th>
-      <td style="background-color: hsl(0, 20%, 10%)"></td>
-      <td style="background-color: hsl(30, 20%, 10%)"></td>
-      <td style="background-color: hsl(60, 20%, 10%)"></td>
-      <td style="background-color: hsl(90, 20%, 10%)"></td>
-      <td style="background-color: hsl(120, 20%, 10%)"></td>
-      <td style="background-color: hsl(150, 20%, 10%)"></td>
-      <td style="background-color: hsl(180, 20%, 10%)"></td>
-      <td style="background-color: hsl(210, 20%, 10%)"></td>
-      <td style="background-color: hsl(240, 20%, 10%)"></td>
-      <td style="background-color: hsl(270, 20%, 10%)"></td>
-      <td style="background-color: hsl(300, 20%, 10%)"></td>
-      <td style="background-color: hsl(330, 20%, 10%)"></td>
+      <td style="background-color: hsl(0, 40%, 10%)"></td>
+      <td style="background-color: hsl(30, 40%, 10%)"></td>
+      <td style="background-color: hsl(60, 40%, 10%)"></td>
+      <td style="background-color: hsl(90, 40%, 10%)"></td>
+      <td style="background-color: hsl(120, 40%, 10%)"></td>
+      <td style="background-color: hsl(150, 40%, 10%)"></td>
+      <td style="background-color: hsl(180, 40%, 10%)"></td>
+      <td style="background-color: hsl(210, 40%, 10%)"></td>
+      <td style="background-color: hsl(240, 40%, 10%)"></td>
+      <td style="background-color: hsl(270, 40%, 10%)"></td>
+      <td style="background-color: hsl(300, 40%, 10%)"></td>
+      <td style="background-color: hsl(330, 40%, 10%)"></td>
       <td style="background-color: hsl(0, 0%, 10%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">20</th>
-      <td style="background-color: hsl(0, 20%, 20%)"></td>
-      <td style="background-color: hsl(30, 20%, 20%)"></td>
-      <td style="background-color: hsl(60, 20%, 20%)"></td>
-      <td style="background-color: hsl(90, 20%, 20%)"></td>
-      <td style="background-color: hsl(120, 20%, 20%)"></td>
-      <td style="background-color: hsl(150, 20%, 20%)"></td>
-      <td style="background-color: hsl(180, 20%, 20%)"></td>
-      <td style="background-color: hsl(210, 20%, 20%)"></td>
-      <td style="background-color: hsl(240, 20%, 20%)"></td>
-      <td style="background-color: hsl(270, 20%, 20%)"></td>
-      <td style="background-color: hsl(300, 20%, 20%)"></td>
-      <td style="background-color: hsl(330, 20%, 20%)"></td>
+      <td style="background-color: hsl(0, 40%, 20%)"></td>
+      <td style="background-color: hsl(30, 40%, 20%)"></td>
+      <td style="background-color: hsl(60, 40%, 20%)"></td>
+      <td style="background-color: hsl(90, 40%, 20%)"></td>
+      <td style="background-color: hsl(120, 40%, 20%)"></td>
+      <td style="background-color: hsl(150, 40%, 20%)"></td>
+      <td style="background-color: hsl(180, 40%, 20%)"></td>
+      <td style="background-color: hsl(210, 40%, 20%)"></td>
+      <td style="background-color: hsl(240, 40%, 20%)"></td>
+      <td style="background-color: hsl(270, 40%, 20%)"></td>
+      <td style="background-color: hsl(300, 40%, 20%)"></td>
+      <td style="background-color: hsl(330, 40%, 20%)"></td>
       <td style="background-color: hsl(0, 0%, 20%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">30</th>
-      <td style="background-color: hsl(0, 20%, 30%)"></td>
-      <td style="background-color: hsl(30, 20%, 30%)"></td>
-      <td style="background-color: hsl(60, 20%, 30%)"></td>
-      <td style="background-color: hsl(90, 20%, 30%)"></td>
-      <td style="background-color: hsl(120, 20%, 30%)"></td>
-      <td style="background-color: hsl(150, 20%, 30%)"></td>
-      <td style="background-color: hsl(180, 20%, 30%)"></td>
-      <td style="background-color: hsl(210, 20%, 30%)"></td>
-      <td style="background-color: hsl(240, 20%, 30%)"></td>
-      <td style="background-color: hsl(270, 20%, 30%)"></td>
-      <td style="background-color: hsl(300, 20%, 30%)"></td>
-      <td style="background-color: hsl(330, 20%, 30%)"></td>
+      <td style="background-color: hsl(0, 40%, 30%)"></td>
+      <td style="background-color: hsl(30, 40%, 30%)"></td>
+      <td style="background-color: hsl(60, 40%, 30%)"></td>
+      <td style="background-color: hsl(90, 40%, 30%)"></td>
+      <td style="background-color: hsl(120, 40%, 30%)"></td>
+      <td style="background-color: hsl(150, 40%, 30%)"></td>
+      <td style="background-color: hsl(180, 40%, 30%)"></td>
+      <td style="background-color: hsl(210, 40%, 30%)"></td>
+      <td style="background-color: hsl(240, 40%, 30%)"></td>
+      <td style="background-color: hsl(270, 40%, 30%)"></td>
+      <td style="background-color: hsl(300, 40%, 30%)"></td>
+      <td style="background-color: hsl(330, 40%, 30%)"></td>
       <td style="background-color: hsl(0, 0%, 30%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">40</th>
-      <td style="background-color: hsl(0, 20%, 40%)"></td>
-      <td style="background-color: hsl(30, 20%, 40%)"></td>
-      <td style="background-color: hsl(60, 20%, 40%)"></td>
-      <td style="background-color: hsl(90, 20%, 40%)"></td>
-      <td style="background-color: hsl(120, 20%, 40%)"></td>
-      <td style="background-color: hsl(150, 20%, 40%)"></td>
-      <td style="background-color: hsl(180, 20%, 40%)"></td>
-      <td style="background-color: hsl(210, 20%, 40%)"></td>
-      <td style="background-color: hsl(240, 20%, 40%)"></td>
-      <td style="background-color: hsl(270, 20%, 40%)"></td>
-      <td style="background-color: hsl(300, 20%, 40%)"></td>
-      <td style="background-color: hsl(330, 20%, 40%)"></td>
+      <td style="background-color: hsl(0, 40%, 40%)"></td>
+      <td style="background-color: hsl(30, 40%, 40%)"></td>
+      <td style="background-color: hsl(60, 40%, 40%)"></td>
+      <td style="background-color: hsl(90, 40%, 40%)"></td>
+      <td style="background-color: hsl(120, 40%, 40%)"></td>
+      <td style="background-color: hsl(150, 40%, 40%)"></td>
+      <td style="background-color: hsl(180, 40%, 40%)"></td>
+      <td style="background-color: hsl(210, 40%, 40%)"></td>
+      <td style="background-color: hsl(240, 40%, 40%)"></td>
+      <td style="background-color: hsl(270, 40%, 40%)"></td>
+      <td style="background-color: hsl(300, 40%, 40%)"></td>
+      <td style="background-color: hsl(330, 40%, 40%)"></td>
       <td style="background-color: hsl(0, 0%, 40%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">50</th>
-      <td style="background-color: hsl(0, 20%, 50%)"></td>
-      <td style="background-color: hsl(30, 20%, 50%)"></td>
-      <td style="background-color: hsl(60, 20%, 50%)"></td>
-      <td style="background-color: hsl(90, 20%, 50%)"></td>
-      <td style="background-color: hsl(120, 20%, 50%)"></td>
-      <td style="background-color: hsl(150, 20%, 50%)"></td>
-      <td style="background-color: hsl(180, 20%, 50%)"></td>
-      <td style="background-color: hsl(210, 20%, 50%)"></td>
-      <td style="background-color: hsl(240, 20%, 50%)"></td>
-      <td style="background-color: hsl(270, 20%, 50%)"></td>
-      <td style="background-color: hsl(300, 20%, 50%)"></td>
-      <td style="background-color: hsl(330, 20%, 50%)"></td>
+      <td style="background-color: hsl(0, 40%, 50%)"></td>
+      <td style="background-color: hsl(30, 40%, 50%)"></td>
+      <td style="background-color: hsl(60, 40%, 50%)"></td>
+      <td style="background-color: hsl(90, 40%, 50%)"></td>
+      <td style="background-color: hsl(120, 40%, 50%)"></td>
+      <td style="background-color: hsl(150, 40%, 50%)"></td>
+      <td style="background-color: hsl(180, 40%, 50%)"></td>
+      <td style="background-color: hsl(210, 40%, 50%)"></td>
+      <td style="background-color: hsl(240, 40%, 50%)"></td>
+      <td style="background-color: hsl(270, 40%, 50%)"></td>
+      <td style="background-color: hsl(300, 40%, 50%)"></td>
+      <td style="background-color: hsl(330, 40%, 50%)"></td>
       <td style="background-color: hsl(0, 0%, 50%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">60</th>
-      <td style="background-color: hsl(0, 20%, 60%)"></td>
-      <td style="background-color: hsl(30, 20%, 60%)"></td>
-      <td style="background-color: hsl(60, 20%, 60%)"></td>
-      <td style="background-color: hsl(90, 20%, 60%)"></td>
-      <td style="background-color: hsl(120, 20%, 60%)"></td>
-      <td style="background-color: hsl(150, 20%, 60%)"></td>
-      <td style="background-color: hsl(180, 20%, 60%)"></td>
-      <td style="background-color: hsl(210, 20%, 60%)"></td>
-      <td style="background-color: hsl(240, 20%, 60%)"></td>
-      <td style="background-color: hsl(270, 20%, 60%)"></td>
-      <td style="background-color: hsl(300, 20%, 60%)"></td>
-      <td style="background-color: hsl(330, 20%, 60%)"></td>
+      <td style="background-color: hsl(0, 40%, 60%)"></td>
+      <td style="background-color: hsl(30, 40%, 60%)"></td>
+      <td style="background-color: hsl(60, 40%, 60%)"></td>
+      <td style="background-color: hsl(90, 40%, 60%)"></td>
+      <td style="background-color: hsl(120, 40%, 60%)"></td>
+      <td style="background-color: hsl(150, 40%, 60%)"></td>
+      <td style="background-color: hsl(180, 40%, 60%)"></td>
+      <td style="background-color: hsl(210, 40%, 60%)"></td>
+      <td style="background-color: hsl(240, 40%, 60%)"></td>
+      <td style="background-color: hsl(270, 40%, 60%)"></td>
+      <td style="background-color: hsl(300, 40%, 60%)"></td>
+      <td style="background-color: hsl(330, 40%, 60%)"></td>
       <td style="background-color: hsl(0, 0%, 60%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">70</th>
-      <td style="background-color: hsl(0, 20%, 70%)"></td>
-      <td style="background-color: hsl(30, 20%, 70%)"></td>
-      <td style="background-color: hsl(60, 20%, 70%)"></td>
-      <td style="background-color: hsl(90, 20%, 70%)"></td>
-      <td style="background-color: hsl(120, 20%, 70%)"></td>
-      <td style="background-color: hsl(150, 20%, 70%)"></td>
-      <td style="background-color: hsl(180, 20%, 70%)"></td>
-      <td style="background-color: hsl(210, 20%, 70%)"></td>
-      <td style="background-color: hsl(240, 20%, 70%)"></td>
-      <td style="background-color: hsl(270, 20%, 70%)"></td>
-      <td style="background-color: hsl(300, 20%, 70%)"></td>
-      <td style="background-color: hsl(330, 20%, 70%)"></td>
+      <td style="background-color: hsl(0, 40%, 70%)"></td>
+      <td style="background-color: hsl(30, 40%, 70%)"></td>
+      <td style="background-color: hsl(60, 40%, 70%)"></td>
+      <td style="background-color: hsl(90, 40%, 70%)"></td>
+      <td style="background-color: hsl(120, 40%, 70%)"></td>
+      <td style="background-color: hsl(150, 40%, 70%)"></td>
+      <td style="background-color: hsl(180, 40%, 70%)"></td>
+      <td style="background-color: hsl(210, 40%, 70%)"></td>
+      <td style="background-color: hsl(240, 40%, 70%)"></td>
+      <td style="background-color: hsl(270, 40%, 70%)"></td>
+      <td style="background-color: hsl(300, 40%, 70%)"></td>
+      <td style="background-color: hsl(330, 40%, 70%)"></td>
       <td style="background-color: hsl(0, 0%, 70%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">80</th>
-      <td style="background-color: hsl(0, 20%, 80%)"></td>
-      <td style="background-color: hsl(30, 20%, 80%)"></td>
-      <td style="background-color: hsl(60, 20%, 80%)"></td>
-      <td style="background-color: hsl(90, 20%, 80%)"></td>
-      <td style="background-color: hsl(120, 20%, 80%)"></td>
-      <td style="background-color: hsl(150, 20%, 80%)"></td>
-      <td style="background-color: hsl(180, 20%, 80%)"></td>
-      <td style="background-color: hsl(210, 20%, 80%)"></td>
-      <td style="background-color: hsl(240, 20%, 80%)"></td>
-      <td style="background-color: hsl(270, 20%, 80%)"></td>
-      <td style="background-color: hsl(300, 20%, 80%)"></td>
-      <td style="background-color: hsl(330, 20%, 80%)"></td>
+      <td style="background-color: hsl(0, 40%, 80%)"></td>
+      <td style="background-color: hsl(30, 40%, 80%)"></td>
+      <td style="background-color: hsl(60, 40%, 80%)"></td>
+      <td style="background-color: hsl(90, 40%, 80%)"></td>
+      <td style="background-color: hsl(120, 40%, 80%)"></td>
+      <td style="background-color: hsl(150, 40%, 80%)"></td>
+      <td style="background-color: hsl(180, 40%, 80%)"></td>
+      <td style="background-color: hsl(210, 40%, 80%)"></td>
+      <td style="background-color: hsl(240, 40%, 80%)"></td>
+      <td style="background-color: hsl(270, 40%, 80%)"></td>
+      <td style="background-color: hsl(300, 40%, 80%)"></td>
+      <td style="background-color: hsl(330, 40%, 80%)"></td>
       <td style="background-color: hsl(0, 0%, 80%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">90</th>
-      <td style="background-color: hsl(0, 20%, 90%)"></td>
-      <td style="background-color: hsl(30, 20%, 90%)"></td>
-      <td style="background-color: hsl(60, 20%, 90%)"></td>
-      <td style="background-color: hsl(90, 20%, 90%)"></td>
-      <td style="background-color: hsl(120, 20%, 90%)"></td>
-      <td style="background-color: hsl(150, 20%, 90%)"></td>
-      <td style="background-color: hsl(180, 20%, 90%)"></td>
-      <td style="background-color: hsl(210, 20%, 90%)"></td>
-      <td style="background-color: hsl(240, 20%, 90%)"></td>
-      <td style="background-color: hsl(270, 20%, 90%)"></td>
-      <td style="background-color: hsl(300, 20%, 90%)"></td>
-      <td style="background-color: hsl(330, 20%, 90%)"></td>
+      <td style="background-color: hsl(0, 40%, 90%)"></td>
+      <td style="background-color: hsl(30, 40%, 90%)"></td>
+      <td style="background-color: hsl(60, 40%, 90%)"></td>
+      <td style="background-color: hsl(90, 40%, 90%)"></td>
+      <td style="background-color: hsl(120, 40%, 90%)"></td>
+      <td style="background-color: hsl(150, 40%, 90%)"></td>
+      <td style="background-color: hsl(180, 40%, 90%)"></td>
+      <td style="background-color: hsl(210, 40%, 90%)"></td>
+      <td style="background-color: hsl(240, 40%, 90%)"></td>
+      <td style="background-color: hsl(270, 40%, 90%)"></td>
+      <td style="background-color: hsl(300, 40%, 90%)"></td>
+      <td style="background-color: hsl(330, 40%, 90%)"></td>
       <td style="background-color: hsl(0, 0%, 90%)"></td>
     </tr>
     <tr>
       <th style="text-align: end">100</th>
-      <td style="background-color: hsl(0, 20%, 100%)"></td>
-      <td style="background-color: hsl(30, 20%, 100%)"></td>
-      <td style="background-color: hsl(60, 20%, 100%)"></td>
-      <td style="background-color: hsl(90, 20%, 100%)"></td>
-      <td style="background-color: hsl(120, 20%, 100%)"></td>
-      <td style="background-color: hsl(150, 20%, 100%)"></td>
-      <td style="background-color: hsl(180, 20%, 100%)"></td>
-      <td style="background-color: hsl(210, 20%, 100%)"></td>
-      <td style="background-color: hsl(240, 20%, 100%)"></td>
-      <td style="background-color: hsl(270, 20%, 100%)"></td>
-      <td style="background-color: hsl(300, 20%, 100%)"></td>
-      <td style="background-color: hsl(330, 20%, 100%)"></td>
+      <td style="background-color: hsl(0, 40%, 100%)"></td>
+      <td style="background-color: hsl(30, 40%, 100%)"></td>
+      <td style="background-color: hsl(60, 40%, 100%)"></td>
+      <td style="background-color: hsl(90, 40%, 100%)"></td>
+      <td style="background-color: hsl(120, 40%, 100%)"></td>
+      <td style="background-color: hsl(150, 40%, 100%)"></td>
+      <td style="background-color: hsl(180, 40%, 100%)"></td>
+      <td style="background-color: hsl(210, 40%, 100%)"></td>
+      <td style="background-color: hsl(240, 40%, 100%)"></td>
+      <td style="background-color: hsl(270, 40%, 100%)"></td>
+      <td style="background-color: hsl(300, 40%, 100%)"></td>
+      <td style="background-color: hsl(330, 40%, 100%)"></td>
       <td style="background-color: hsl(0, 0%, 100%)"></td>
     </tr>
   </tbody>
 </table>
+
+The colors in this blog are derived from hue `210deg` at saturation `40%`.
 
 For a great demonstration of using `hsl()`, see [Learn how to use hue in CSS colors with
 HSL](https://developer.mozilla.org/en-US/blog/learn-css-hues-colors-hsl/).
