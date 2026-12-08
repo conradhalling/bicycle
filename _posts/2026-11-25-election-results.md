@@ -44,6 +44,17 @@ Congress to investigate corruption and lawlessness in the Trump administration.
 They will also stop approving Trump's nominations of incompetent and reckless
 persons for federal judge positions.
 
+[Emily's List](https://emilyslist.org/),
+of which I am a member, has successfully promoted the election
+of progressive women to the U.S. House of Representatives, Senate, and other
+offices. In a
+[letter](https://emilyslist.org/news/13038/)
+released on November 10, the organization listed some of its accomplishments:
+
+-   women flipped twenty House seats
+-   at least 117 women will serve in the Democratic caucus in the House
+-   Emily's List helped elect four women to the U.S. Senate
+
 What is perhaps even more important is that Democrats did well in state
 elections, too, even in what were considered deeply conservative states. Because
 of federalism under the Constitution, states retain a great deal of power.
