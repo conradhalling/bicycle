@@ -14,13 +14,13 @@ timezone: America/New_York
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Conrad Halling
+title: Bicycle
 
-tagline: Running, bicycling, books, computing, popular music, cello, guitar, and other topics.
+tagline: Bicycling and touring.
 
 
 description: >- # used by seo meta and the atom feed
-  This is a blog about running, bicycling, books, computing, popular music, cello, guitar, and other topics.
+  This is a blog about bicycles, bicycling, and touring by bicycle.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -28,7 +28,7 @@ url: "https://conradhalling.com"
 
 # The base URL of your site
 # baseurl: "/~halto/blog"
-baseurl: "/blog"
+baseurl: "/bicycle"
 
 paginate: 10
 
