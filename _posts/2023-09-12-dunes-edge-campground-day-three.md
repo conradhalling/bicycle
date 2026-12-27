@@ -1,5 +1,5 @@
 ---
-title: "Bicycle Tour: Dune's Edge Campground, Day Three"
+title: "Bicycle Tour: Dune’s Edge Campground, Day Three"
 description: I hiked in the Provincelands north of Provincetown.
 date: 2023-09-12 22:17:00 -0400
 author: conrad

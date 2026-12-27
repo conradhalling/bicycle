@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2023, Day Six"
 description: On the last day of this tour, I rode from Wellfleet Hollow State Park to Provincetown, where I caught the fast ferry to Boston and rode home to Somerville.
 date: 2023-09-29 22:22:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2023-09-29/
+image:
+  path: waiting-for-the-fast-ferry-to-boston.png
+  alt: "Waiting on MacMillan Pier in Provincetown for the fast ferry to Boston"
 ---
 
 On Friday, September 29, 2023, I checked the weather forecast, which predicted

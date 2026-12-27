@@ -3,8 +3,11 @@ title: "Bicycle Tour: Otter River State Forest, Day One"
 description: On the first day of a five-day tour, I rode from Somerville to Spacious Skies Minute Man Campground, my overnight stop on my way to Otter River State Forest.
 date: 2024-05-30 19:57:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2024-05-30/
+image:
+  path: my-campsite-at-spacious-skies-minute-man-campground.png
+  alt: "My campsite at Spacious Skies Minute Man Campground"
 ---
 
 On Thursday, May 30, 2024, I rode the first of two segments of a tour to Otter

@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2023, Day Five"
 description: I rode from Nickerson State Park to Wellfleet Hollow State Park. I explored Wellfleet by bicycle.
 date: 2023-09-28 19:57:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2023-09-28/
+image:
+  path: my-campsite-at-wellfleet-hollow-state-campground.png
+  alt: "My campsite at Wellfleet Hollow State Campground"
 ---
 
 On Thursday, September 28, 2023, I rode on the Cape Cod Rail Trail from

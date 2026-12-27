@@ -3,8 +3,11 @@ title: "Bicycle Tour: Otter River State Forest, Day Five"
 description: On the fifth and last day of a five-day tour to Otter River State Forest, I rode from Spacious Skies Minute Man Campground to my home.
 date: 2024-06-03 14:22:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2024-06-03/
+image:
+  path: three-horses-at-silverstone-stables-and-farms.png
+  alt: "Three horses at Silverstone Stables and Farms"
 ---
 
 On Monday, June 3, 2024, on the fifth and last day my tour to Otter River State

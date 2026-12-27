@@ -3,8 +3,11 @@ title: "Bicycle Tour: Otter River State Forest, Day Four"
 description: On the fourth day of a five-day tour, I rode from Otter River State Forest to Spacious Skies Minute Man Campground.
 date: 2024-06-02 21:21:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2024-06-02/
+image:
+  path: shady-and-quiet-goodrich-street.png
+  alt: "Quiet and shady Goodrich Street"
 ---
 
 On Sunday, June 2, 2024, on the fourth day of my tour to Otter River State

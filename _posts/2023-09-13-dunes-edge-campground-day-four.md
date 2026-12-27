@@ -1,5 +1,5 @@
 ---
-title: "Bicycle Tour: Dune's Edge Campground, Day Four"
+title: "Bicycle Tour: Dune’s Edge Campground, Day Four"
 description: The remnants of Hurricane Lee compelled me to go home early.
 date: 2023-09-13 18:23:00 -0400
 author: conrad

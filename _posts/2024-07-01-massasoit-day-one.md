@@ -3,8 +3,11 @@ title: "Bicycle Tour: Massasoit State Park, Day One"
 description: I rode from my house to Massasoit State Park for two days of camping.
 date: 2024-07-01 20:43:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2024-07-01/
+image:
+  path: ponkapoag-trail.png
+  alt: "The Ponkapoag Trail"
 ---
 
 On Monday, July 1, 2024, I rode from my home in

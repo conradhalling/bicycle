@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2023, Day Four"
 description: I walked from Nickerson State Park into Orleans and explored the town on foot.
 date: 2023-09-27 20:59:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2023-09-27/
+image:
+  path: cape-cod-bay.png
+  alt: "Cape Cod Bay"
 ---
 
 On Wednesday, September 27, 2023, I spent my fourth day at Nickerson State Park.

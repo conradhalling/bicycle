@@ -3,8 +3,11 @@ title: "Bicycle Tour: Spacious Skies Minute Man, Day One"
 description: To start my first bicycle tour of 2024, I rode from my home to Spacious Skies Minute Man Campground.
 date: 2024-05-19 19:14:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2024-05-19/
+image:
+  path: my-loaded-surly-disc-trucker-with-its-click-stand.jpeg
+  alt: "My loaded Surly Disc Trucker with its Click-Stand"
 ---
 
 On Sunday, May 19, 2024, I started touring for 2024 by riding from my home in
@@ -45,11 +48,6 @@ spacious campsite at Spacious Skies Minute Man Campground_
 theme](the-streets-in-the-campground-have-an-astronomical-theme.jpeg){:
 width="800" height="600" }_The
 streets in the campground have an astronomical theme_
-
-![A view of the nicely wooded
-campground](a-view-of-the-nicely-wooded-campground.jpeg){:
-width="800" height="600" }_A view of the nicely
-wooded campground_
 
 The campground has about 100 sites with a central restroom with showers and a
 dishwashing station. Nearby are the office, a laundry room, a swimming pool, and

@@ -3,8 +3,11 @@ title: "Bicycle Tour: Otter River State Forest, Day Two"
 description: On the second day of a five-day tour, I rode from Spacious Skies Minute Man Campground to Otter River State Forest.
 date: 2024-05-31 22:03:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2024-05-31/
+image:
+  path: rest-break-at-crocker-playground-in-west-fitchburg.png
+  alt: "Rest break at Crocker Playground in West Fitchburg"
 ---
 
 On Friday, May 31, 2024, I rode the second segment of a tour to Otter

@@ -3,8 +3,11 @@ title: "Bicycle Tour: Otter River State Forest, Day Three"
 description: On the third day of a five-day tour, I enjoyed a quiet day at Otter River State Forest.
 date: 2024-06-01 19:55:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2024-06-01/
+image:
+  path: otter-river-state-forest-entrance-sign.png
+  alt: "Otter River State Forest entrance sign"
 ---
 
 On Saturday, June 1, 2024, I enjoyed a rest day at Otter River State Forest by
