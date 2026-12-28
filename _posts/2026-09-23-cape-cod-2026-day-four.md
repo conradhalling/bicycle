@@ -3,8 +3,11 @@ title: "Camping: Cape Cod 2026, Day Four"
 description: "Today I drove to Gray’s each, the Edward Gorey House, and Titcomb’s Bookshop. In the afternoon I walked to the Sandwich Glass Museum, and I stretched my legs on the bike."
 date: 2026-09-23 19:18:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-09-23/
+image:
+    path: shawme_lake.png
+    alt: "Shawme Lake"
 ---
 
 Wednesday, September 23, 2026, was the fourth of five days of camping at

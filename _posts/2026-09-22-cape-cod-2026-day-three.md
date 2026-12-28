@@ -3,8 +3,11 @@ title: "Camping: Cape Cod 2026, Day Three"
 description: I rode 35 miles total from Shawme-Crowell State Forest to the north trailhead of the Shining Sea Bikeway and back. I walked 5.6 miles in the afternoon.
 date: 2026-09-22 20:16:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-09-22/
+image:
+    path: bike_route_1.png
+    alt: "Route 28A Bike Route 1 Sign"
 ---
 
 Tuesday, September 22, 2026, was the third of five days of camping at

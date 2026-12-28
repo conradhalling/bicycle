@@ -3,8 +3,11 @@ title: "Camping: Cape Cod 2026, Day Five"
 description: I walked and bicycled in Shawme-Crowell State Forest before driving home, making a stop on the way at Myles Standish State Forest.
 date: 2026-09-24 20:20:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-09-24/
+image:
+    path: pitch_pine_and_scrub_oak_forest.png
+    alt: "Pitch Pine and Scrub Oak Forest at Mt. Perry"
 ---
 
 Thursday, September 24, 2026, was the last of five days of camping at

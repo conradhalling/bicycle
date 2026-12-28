@@ -3,8 +3,11 @@ title: "Camping: White Mountains 2026, Day Three"
 description: Today I rode the Conway Scenic Railroad, hiked a little, and bicycled in Franconia Notch State Park.
 date: 2026-08-25 20:03:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-08-25/
+image:
+    path: lost_pond.png
+    alt: "Lost Pond"
 ---
 
 Tuesday, August 25, 2026, was the third of six days of camping at

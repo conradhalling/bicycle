@@ -3,8 +3,11 @@ title: "Camping: White Mountains 2026, Day Four"
 description: Today I hiked and bicycled in Franconia Notch State Park.
 date: 2026-08-26 20:17:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-08-26/
+image:
+    path: cliffs_near_profile_lake.png
+    alt: "Cliffs Near Profile Lake"
 ---
 
 Wednesday, August 26, 2026, was the fourth of six days of camping at

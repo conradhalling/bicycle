@@ -3,8 +3,11 @@ title: "Camping: Cape Cod 2026, Day One"
 description: I drove from Somerville to the Shawme-Crowell State Forest Campground in Sandwich, Massachusetts, where I began five days of camping, bicycling, hiking, and sight-seeing.
 date: 2026-09-20 19:09:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-09-20/
+image:
+    path: campsite.png
+    alt: "My Campsite at Shawme-Crowell State Forest"
 ---
 
 Sunday, September 20, 2026, was the first of five days of camping at

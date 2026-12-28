@@ -3,8 +3,11 @@ title: "Camping: White Mountains 2026, Day Five"
 description: Today I hiked and bicycled in Franconia Notch State Park.
 date: 2026-08-27 19:47:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-08-27/
+image:
+    path: swiftwater_falls.png
+    alt: "Swiftwater Falls on the Falling Waters Trail"
 ---
 
 Thursday, August 27, 2026, was the fifth of six days of camping at

@@ -3,7 +3,10 @@ title: "Camping: White Mountains 2026, Day Six"
 description: Today I did a quick bicycle ride in Franconia Notch State Park before driving home.
 date: 2026-08-28 17:23:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
+image:
+    path: grassy_wayside.png
+    alt: "Grassy Wayside"
 media_subpath: /assets/img/2026-08-28/
 ---
 

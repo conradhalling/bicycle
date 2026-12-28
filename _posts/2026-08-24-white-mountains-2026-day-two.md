@@ -3,8 +3,11 @@ title: "Camping: White Mountains 2026, Day Two"
 description: Today I participated in a short nature hike, I rode to the top of Mt. Washington on the Cog Railroad, and I rode my bicycle on the Franconia Notch Recreation Path.
 date: 2026-08-24 19:43:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-08-24/
+image:
+    path: presidential_range.png
+    alt: "he Presidential Range"
 ---
 
 Monday, August 24, 2026, was the second of six days of camping at

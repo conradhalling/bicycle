@@ -3,8 +3,11 @@ title: "Camping: Cape Cod 2026, Day Two"
 description: "I spent four hours at Heritage Museums & Gardens. Later in the afternoon I explored Sandwich and the Cape Cod Canal Trail on my bicycle."
 date: 2026-09-21 20:13:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-09-21/
+image:
+    path: forest_trail.png
+    alt: "Trail to Heritage Museums & Gardens in Shawme-Crowell State Forest"
 ---
 
 Monday, September 21, 2026, was the second of five days of camping at
