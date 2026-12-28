@@ -3,8 +3,11 @@ title: "Bicycle Tour: Lorraine Campground, Day Three"
 description: I rode home from Lorraine Campground after a two-night stay.
 date: 2025-08-29 18:14:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-08-29/
+image:
+    path: horn-pond-brook-bike-path-in-winchester.png
+    alt: "Horn Pond Brook Bike Path in Winchester"
 ---
 
 Friday, August 29, 2025, was the last of three days I spent at Lorraine

@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2025, Day Eight"
 description: I travelled from Nickerson State Park to Somerville via bicycle trails and the Provincetown Fast Ferry.
 date: 2025-09-10 22:01:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-09-10/
+image:
+    path: waiting-for-the-fast-ferry-in-provincetown.png
+    alt: "Waiting for the Fast Ferry in Provincetown"
 ---
 
 Wednesday, September 10, 2025, was the eighth and final day of my tour on Cape

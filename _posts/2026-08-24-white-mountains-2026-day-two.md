@@ -7,7 +7,7 @@ category: Camping
 media_subpath: /assets/img/2026-08-24/
 image:
     path: presidential_range.png
-    alt: "he Presidential Range"
+    alt: "The Presidential Range"
 ---
 
 Monday, August 24, 2026, was the second of six days of camping at

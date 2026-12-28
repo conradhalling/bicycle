@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2025, Day Six"
 description: I rode twenty miles today and hiked another nine.
 date: 2025-09-08 20:01:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-09-08/
+image:
+    path: little-cliff-pond-in-nickerson-state-park.png
+    alt: "Little Cliff Pond in Nickerson State Park"
 ---
 
 Monday, September 8, 2025, was the sixth day of my tour of Cape Cod.

@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2025, Day Four"
 description: I did not ride today, but I walked to Truro Vineyards for lunch.
 date: 2025-09-06 19:47:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-09-06/
+image:
+    path: truro-vineyards-entrance-sign.png
+    alt: "Truro Vineyards entrace sign"
 ---
 
 Saturday, September 6, 2025, was the fourth day of my tour of Cape Cod.

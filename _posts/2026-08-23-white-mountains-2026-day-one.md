@@ -3,8 +3,11 @@ title: "Camping: White Mountains 2026, Day One"
 description: I drove from Somerville to the Lafayette Place Campground in Franconia Notch State Park, New Hampshire, where I began six days of camping, bicycling, riding trains, and hiking.
 date: 2026-08-23 19:27:00 -0400
 author: conrad
-categories: [Camping]
+category: Camping
 media_subpath: /assets/img/2026-08-23/
+image:
+    path: franconia_notch_recreation_path.png
+    alt: "Franconia Notch Recreation Path"
 ---
 
 Sunday, August 23, 2026, was the first of six days of camping at

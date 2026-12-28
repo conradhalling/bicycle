@@ -3,8 +3,11 @@ title: "Installing Ortlieb Anti-Theft Cables"
 description: "I installed Ortlieb's anti-theft cables on my new panniers."
 date: 2025-08-14 09:57 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-08-14/
+image:
+    path: installed_security_cable.png
+    alt: "Installed security cable"
 ---
 
 Two weeks ago I purchased a pair of sun yellow
@@ -29,7 +32,7 @@ The trickiest part of the installation is feeding the loop at the end of the
 cable through the tiny slot in the rail. Here is a photo showing the
 installed cable.
 
-![Installed Security Cable](installed_security_cable.png){: width="640" height="573" }_Installed Security Cable_
+![Installed security cable](installed_security_cable.png){: width="640" height="573" }_Installed Security Cable_
 
 See the instruction sheet for how to pull the cable out and secure it using
 a lock. These cables won't deter a determined thief, but they will prevent

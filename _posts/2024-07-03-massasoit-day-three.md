@@ -3,8 +3,11 @@ title: "Bicycle Tour: Massasoit State Park, Day Three"
 description: I rode 45 very pleasant miles from Massasoit State Park to my home.
 date: 2024-07-03 21:00:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2024-07-03/
+image:
+    path: ames-long-pond-looking-north.png
+    alt: "Ames Long Pond, looking north"
 ---
 
 On Wednesday, July 3, 2024, I rode from

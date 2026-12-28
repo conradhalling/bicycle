@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2025, Day One"
 description: I travelled from Somerville to the North of Highland Camping Area on Cape Cod, with about twelve miles of bicycle riding and fifty-four miles on the Provincetown Fast Ferry.
 date: 2025-09-03 19:27:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-09-03/
+image:
+    path: pitch-pine-forest-near-head-of-the-meadow-beach.png
+    alt: "Pitch pine forest near the Head of the Meadow Beach"
 ---
 
 Wednesday, September 3, 2025, was the first of eight days and seven nights of

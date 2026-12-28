@@ -3,7 +3,7 @@ title: "Watching Bicycle Racing"
 description: "My mornings are filled this summer with watching bicycle racing."
 date: 2025-07-12 07:57:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 ---
 
 In 2023 I discovered that I enjoyed watching bicycle racing, and I watched

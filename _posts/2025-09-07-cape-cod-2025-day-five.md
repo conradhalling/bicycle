@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2025, Day Five"
 description: I rode 31 miles in the rain from North of Highland Camping Area to Nickerson State Park.
 date: 2025-09-07 18:14:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-09-07/
+image:
+    path: bike-route-1-sign-on-castle-rd-at-truro-center-rd.png
+    alt: "Bicycle Route 1 Sign on Castle Road at Truro Center Road"
 ---
 
 Sunday, September 7, 2025, was the fifth day of my tour of Cape Cod.

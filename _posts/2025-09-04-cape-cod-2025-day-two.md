@@ -5,6 +5,9 @@ date: 2025-09-04 18:04:00 -0400
 author: conrad
 categories: [Bicycling]
 media_subpath: /assets/img/2025-09-04/
+image:
+    path: provincelands-bike-trail.png
+    alt: "Provincelands Bike Trail"
 ---
 
 Thursday, September 4, 2025, was the second day of my tour of Cape Cod.

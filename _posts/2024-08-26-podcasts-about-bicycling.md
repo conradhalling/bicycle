@@ -3,7 +3,7 @@ title: Podcasts About Bicycling
 description: I created a list of bicycling podcasts.
 date: 2024-08-26 12:23:00 -0500
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 ---
 
 This is an alphabetized list of podcasts about bicycling.

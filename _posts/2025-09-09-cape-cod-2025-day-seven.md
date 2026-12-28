@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2025, Day Seven"
 description: I hiked in the park, I rode to the Little Capistrano Bike Shop to have my bike's brake pads replaced, and I explored Cape Cod from Eastham north to Wellfleet.
 date: 2025-09-09 18:57:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-09-09/
+image:
+    path: nauset-light.png
+    alt: "Nauset Light"
 ---
 
 Tuesday, September 9, 2025, was the seventh day of my tour of Cape Cod.

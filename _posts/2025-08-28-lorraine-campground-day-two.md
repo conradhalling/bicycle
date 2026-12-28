@@ -5,6 +5,9 @@ date: 2025-08-28 21:01:00 -0400
 author: conrad
 categories: [Bicycling]
 media_subpath: /assets/img/2025-08-28/
+image:
+    path: sunbeams-in-lorraine-campground.png
+    alt: "Sunbeams in Lorraine Campground"
 ---
 
 Thursday, August 28, 2025, was the second of three days I spent at Lorraine

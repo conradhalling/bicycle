@@ -3,7 +3,7 @@ title: Bike Cleaning Day
 description: I got my Trek Valencia hybrid bike out to ride and discovered that its rear brake is frozen. So I did what I'd been putting off, I cleaned it.
 date: 2025-03-11 17:49:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 ---
 
 The weather was beautiful today with sunshine and a high temperature of 62 °F

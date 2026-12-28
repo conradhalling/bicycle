@@ -3,8 +3,11 @@ title: "Bicycle Tour: Cape Cod 2025, Day Three"
 description: I visited Highland Light and explored roads in the vicinity.
 date: 2025-09-05 21:43:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-09-05/
+image:
+    path: highland-light.png
+    alt: "Highland Light viewed from the beach"
 ---
 
 Friday, September 5, 2025, was the third day of my tour of Cape Cod.

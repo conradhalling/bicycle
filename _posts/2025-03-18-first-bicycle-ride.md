@@ -3,7 +3,7 @@ title: First Bicycle Ride of 2025
 description: I rode my bicycle for the first time in 2025.
 date: 2025-03-18 10:59:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 ---
 
 Yesterday I picked up my Trek Valencia from [Ace

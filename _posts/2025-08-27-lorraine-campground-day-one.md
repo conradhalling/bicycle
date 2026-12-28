@@ -3,8 +3,11 @@ title: "Bicycle Tour: Lorraine Campground, Day One"
 description: I rode from Somerville to Lorraine Campground in the Harold Parker Forest for a two-night stay.
 date: 2025-08-27 20:22:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2025-08-27/
+image:
+    path: lorraine-campground-after-a-cloudburst.png
+    alt: "Lorraine Campground after a cloudburst"
 ---
 
 Wednesday, August 27, 2025, was the first of three days I spent at Lorraine

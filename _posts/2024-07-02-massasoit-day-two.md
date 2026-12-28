@@ -3,8 +3,11 @@ title: "Bicycle Tour: Massasoit State Park, Day Two"
 description: On my rest day, I did a lot of walking at Massasoit State Park.
 date: 2024-07-02 19:14:00 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 media_subpath: /assets/img/2024-07-02/
+image:
+    path: big-bearhole-pond.png
+    alt: "Big Bearhole Pond"
 ---
 
 On Tuesday, July 2, 2024, I camped and did a lot of walking at

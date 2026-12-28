@@ -3,7 +3,7 @@ title: "Recharging Power Banks with a Bicycle Dynamo Hub"
 description: "On my recent eight-day bicycle tour on Cape Cod, I experimented with charging my power banks using my dynamo hub."
 date: 2025-09-15 10:50 -0400
 author: conrad
-categories: [Bicycling]
+category: Bicycling
 ---
 
 I own three inexpensive
