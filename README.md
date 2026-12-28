@@ -5,7 +5,7 @@
 This repository contains the source files for my
 [blog](https://conradhalling.com/bicycle/) about bicycling and bicycle
 touring. The blog is built using the
-[Jekyll](https://jekyllrb.com/) static site generator with a
+[Jekyll](https://jekyllrb.com/) static website generator with a
 customized version of
 [jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy/)
 version 7.6.0.
